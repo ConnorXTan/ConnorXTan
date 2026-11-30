@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851e3c060bdd41fed06a866c494" height="16" alt=""/> [blue — yung kai](https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851f0e41e5d5a3020c28f3ac396" height="16" alt=""/> [Don’t Like Drill (feat. Central Cee) — Meekz, Central Cee](https://open.spotify.com/track/6LIwF5yxLwnNfVohAwSWdC)
 <!--STATS:END-->
 
 </div>

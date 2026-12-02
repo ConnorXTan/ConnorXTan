@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab6742d3000052b71612fb8703e513fd86977442" height="16" alt=""/> [Cool With You - side B — NewJeans](https://open.spotify.com/track/2VQkdwMgwYOuQGFYyEqEnL)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048515404cbabd4971a17f55ca496" height="16" alt=""/> [clint eyes — ay3demi](https://open.spotify.com/track/3u9eiRDs29vqbBhxxqK8DC)
 <!--STATS:END-->
 
 </div>

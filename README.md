@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048515404cbabd4971a17f55ca496" height="16" alt=""/> [clint eyes — ay3demi](https://open.spotify.com/track/3u9eiRDs29vqbBhxxqK8DC)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851f9a2359739728d2af3284a8e" height="16" alt=""/> [Dark Thoughts — Lil Tecca](https://open.spotify.com/track/7EW7Yivb93qKAtp5qEm5of)
 <!--STATS:END-->
 
 </div>

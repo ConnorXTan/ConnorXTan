@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d0000485171deeeea270e4b26e53059a7" height="16" alt=""/> [one day — Nevi](https://open.spotify.com/track/5Zlz9mzW6eAynvfmym10X6)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048511f9378d9311bcd208a30a0ef" height="16" alt=""/> [DYW Dance — Sunny 6700](https://open.spotify.com/track/3KOZ6ItiRYiojF0nRosom0)
 <!--STATS:END-->
 
 </div>

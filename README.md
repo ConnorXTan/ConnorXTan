@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048519d3cd47ed0b7069eff8843d6" height="16" alt=""/> [Rosethroat — YTK](https://open.spotify.com/track/7Ja0PipIAvDzgiknQeYLOZ)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048516dfb2f70cc657fc889ff9d23" height="16" alt=""/> [Golden Errand — Eliro Tape](https://open.spotify.com/track/1aHaKoZVP3nGTI8OBXMvNX)
 <!--STATS:END-->
 
 </div>

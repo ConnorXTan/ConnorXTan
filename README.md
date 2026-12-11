@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048512aab4ea84f431ad7d92fecbb" height="16" alt=""/> [Ma Meilleure Ennemie - from the series Arcane League of Legends — Stromae, Pomme, Arcane](https://open.spotify.com/track/4lriIG2vNqwDWzOj2I9rtj)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851cc2ef2810c85fde8ec60cbc4" height="16" alt=""/> [A Horse with No Name — America, George Martin](https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt)
 <!--STATS:END-->
 
 </div>

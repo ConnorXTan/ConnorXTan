@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048516dfb2f70cc657fc889ff9d23" height="16" alt=""/> [Golden Errand — Eliro Tape](https://open.spotify.com/track/1aHaKoZVP3nGTI8OBXMvNX)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048512aab4ea84f431ad7d92fecbb" height="16" alt=""/> [Ma Meilleure Ennemie - from the series Arcane League of Legends — Stromae, Pomme, Arcane](https://open.spotify.com/track/4lriIG2vNqwDWzOj2I9rtj)
 <!--STATS:END-->
 
 </div>

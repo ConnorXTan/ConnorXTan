@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851cc2ef2810c85fde8ec60cbc4" height="16" alt=""/> [A Horse with No Name — America, George Martin](https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851472da7a855e1446b36bcb83b" height="16" alt=""/> [Mystery Lady — Masego, Don Toliver](https://open.spotify.com/track/0bkTdkWwGk3OGFX0afD3Wj)
 <!--STATS:END-->
 
 </div>

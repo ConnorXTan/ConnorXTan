@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851472da7a855e1446b36bcb83b" height="16" alt=""/> [Mystery Lady — Masego, Don Toliver](https://open.spotify.com/track/0bkTdkWwGk3OGFX0afD3Wj)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048513fc1588803d1887f11d660cc" height="16" alt=""/> [Mystery of Love — Sufjan Stevens](https://open.spotify.com/track/5GbVzc6Ex5LYlLJqzRQhuy)
 <!--STATS:END-->
 
 </div>

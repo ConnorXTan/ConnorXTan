@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048513fc1588803d1887f11d660cc" height="16" alt=""/> [Mystery of Love — Sufjan Stevens](https://open.spotify.com/track/5GbVzc6Ex5LYlLJqzRQhuy)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851e37fa30574a8964ef73efd1d" height="16" alt=""/> [give me your heart — Zach Templar](https://open.spotify.com/track/1HA9DQwoQMcrkxh4oykvTr)
 <!--STATS:END-->
 
 </div>

@@ -5,7 +5,7 @@
 cs @ uwaterloo · toronto · [connor-tan.me](https://connor-tan.me)
 
 <!--STATS:START-->
-⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d00004851cef68c90d544e27189798be0" height="16" alt=""/> [Angel Dust — Rio Sterling](https://open.spotify.com/track/7GX2k9iK1AWiZRPkcWY044)
+⌨️ **10-word pb:** 238 wpm &nbsp;·&nbsp; 🎧 **last played:** <img src="https://i.scdn.co/image/ab67616d000048518a70ea5a1deebf51427d6e2c" height="16" alt=""/> [Clarity - BUNT. Remix — Zedd, VALORANT, Foxes, BUNT.](https://open.spotify.com/track/13fVuFWEQOGlYY6EaxfQyj)
 <!--STATS:END-->
 
 </div>

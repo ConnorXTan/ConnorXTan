@@ -51,6 +51,7 @@
 <text class="lbl" x="0" y="71">wed</text>
 <text class="lbl" x="0" y="99">fri</text>
 <rect class="c" x="30" y="90" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:60ms"/>
+<rect class="c" x="30" y="104" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:72ms"/>
 <text class="t" x="-89" y="132">less</text>
 <rect class="c" x="-59" y="123" width="11" height="11" rx="2.5" fill="#161b22" style="animation-delay:847ms"/>
 <rect class="c" x="-45" y="123" width="11" height="11" rx="2.5" fill="#0e4429" style="animation-delay:847ms"/>
